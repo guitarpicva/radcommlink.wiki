@@ -49,7 +49,7 @@ cd ~/build/radcommlink
 # optional parameter of the word 'clean' will perform a clean before the build
 if [[ $1 = "clean" ]] 
 then
-	make clean -j2	
+	make clean
 fi
 # ensure output folder is there
 mkdir ~/radcommlink
