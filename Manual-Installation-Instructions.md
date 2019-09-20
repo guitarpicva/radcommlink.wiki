@@ -3,21 +3,25 @@ If the user wishes to do a manual compile and "installation" of radcommlink with
 This is a Qt project, so a working installation of Qt libraries is required, along with the Qt tools like qmake, which produces a Makefile compatible with GNU make.
 
 Thus, for a Linux system, consider installing:
-sudo apt install qt5-default qtbase5-dev-tools qt5-qmake qt5serialport5 qt5network5
+
+```sudo apt install qt5-default qtbase5-dev-tools qt5-qmake qt5serialport5 qt5network5```
 
 If you do not yet have a working build system in place:
-sudo apt install build-essential
+
+```sudo apt install build-essential```
 
 ```which qmake```
 should return the path to the qmake which is currently in the path.
 
-Ensure that the path to "qmake" is in the PATH environment variable.  With a package install of qt5-qmake, the qmake executable should be found in /usr/bin/qmake.  If not, amend your PATH to include it.  
+If qmake is not found, ensure that the path to "qmake" is in the PATH environment variable.  With a package install of qt5-qmake, the qmake executable should be found in /usr/bin/qmake.  If not, amend your PATH to include it.  
 
-```qmake -v``` returns:
+Test qmake:
+
+```qmake -v``` could return:
 
 > qmake: could not find a Qt installation of ''
 
-The user must amend the PATH environment variable to include the path to the chosen Qt instance of the architecture being compiled FOR.
+The user must amend the system PATH environment variable to include the path to the chosen Qt instance of the architecture being compiled FOR.  Strongly consider 
 
 EXAMPLE for 64-bit Linux
 
@@ -53,7 +57,7 @@ then
 fi
 # ensure output folder is there
 mkdir ~/radcommlink
-~/Qt/5.12.3/gcc_64/bin/qmake ~/src/radcommlink/PATerm.pro
+~/Qt/5.12.3/gcc_64/bin/qmake ~/src/radcommlink/radcommlink.pro
 make -j2 && cp radcommlink ~/radcommlink/
 
 ```
