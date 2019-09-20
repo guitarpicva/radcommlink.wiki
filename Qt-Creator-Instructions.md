@@ -4,6 +4,6 @@ Open Qt Creator.
 
 Click the Open Project button on the Welcome page.
 
-Navigate to the radcommlink source folder and choose PATerm.pro
+Navigate to the radcommlink source folder and choose radcommlink.pro
 
 Use the build or run buttons in Qt Creator to build or run the project.
